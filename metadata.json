@@ -1,0 +1,6 @@
+{
+  "name": "Soroban Lab",
+  "description": "Interactive Japanese Soroban abacus calculator with tactile bead physics, wooden sound synthesis, place-value breakdown, and guided learning challenges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

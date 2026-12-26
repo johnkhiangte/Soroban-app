@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Soroban Lab</string>
+    <string name="mode_play">Play</string>
+    <string name="mode_learn">Learn</string>
+    <string name="action_reset">Reset</string>
+    <string name="action_random">Random</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_redo">Redo</string>
+    <string name="action_input">Enter #</string>
+    <string name="action_sound_on">Sound on</string>
+    <string name="action_sound_off">Sound off</string>
+    <string name="breakdown_toggle">Place values</string>
+    <string name="enter_number_title">Set Abacus Number</string>
+    <string name="enter_number_hint">Enter a number to position the beads automatically</string>
+    <string name="enter_number_apply">Set Beads</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="learn_tab_explore">Explore</string>
+    <string name="learn_tab_guide">Guide</string>
+    <string name="learn_tab_challenge">Challenge</string>
+</resources>
